@@ -47,7 +47,7 @@ pip install -e .
 pytest
 ```
 
-Requires Python 3.11 or later. The package uses only the Python standard
+Requires Python 3.12 or later. The package uses only the Python standard
 library (`hashlib`, `json`, `dataclasses`, `html`, `argparse`).
 
 ## Quick start (planned API for v0.1)

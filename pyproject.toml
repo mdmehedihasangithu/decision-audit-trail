@@ -8,7 +8,7 @@ version = "0.0.1"
 description = "Records automated decisions with their explanation, model version, and any human override in a hash-chained, tamper-evident, append-only log."
 readme = "README.md"
 license = "Apache-2.0"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 authors = [{ name = "Md Mehedi Hasan" }]
 keywords = ["audit trail", "trustworthy AI", "hash chain", "AI governance"]
 dependencies = []
