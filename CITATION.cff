@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "decision-audit-trail: tamper-evident logging of automated decisions"
+type: software
+license: Apache-2.0
+version: "0.0.1"
+abstract: "Records automated decisions with their explanation, model version, and any human override in a hash-chained, tamper-evident, append-only log."
+authors:
+  - family-names: "Hasan"
+    given-names: "Md Mehedi"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   <- add your ORCID iD
+repository-code: "https://github.com/mdmehedihasangithu/decision-audit-trail"
+# doi: "10.5281/zenodo.XXXXXXX"   <- add after the first Zenodo release
+# date-released: "2027-MM-DD"     <- set at each release
+keywords:
+  - "audit trail"
+  - "trustworthy AI"
+  - "hash chain"
+  - "AI governance"
+references:
+  - type: report
+    title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)"
+    authors:
+      - name: "National Institute of Standards and Technology"
+    year: 2023
+    doi: "10.6028/NIST.AI.100-1"

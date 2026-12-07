@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decision-audit-trail"
+version = "0.0.1"
+description = "Records automated decisions with their explanation, model version, and any human override in a hash-chained, tamper-evident, append-only log."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "Md Mehedi Hasan" }]
+keywords = ["audit trail", "trustworthy AI", "hash chain", "AI governance"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
